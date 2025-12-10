@@ -1,0 +1,5 @@
+{
+  "name": "SusetGraderAI",
+  "description": "An automated exam grading system allowing teachers to manage answer keys, input student data, and analyze performance with instant grading and statistics.",
+  "requestFramePermissions": []
+}
